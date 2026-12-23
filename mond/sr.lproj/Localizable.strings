@@ -1,0 +1,11 @@
+/* Serbian localization for mondL */
+"warning" = "Упозорење!";
+"respring" = "Respring";
+"not_supported" = "Није подржано!";
+"check_your_ios" = "Vaša verzija iOS-a možda nije podržana u mondL-u.\nmondL podržava samo iOS 26.0 – 26.7.2 / 27.2.";
+"cancel" = "Откажи";
+"done" = "Готово";
+"save_failed" = "Није сачувано";
+"information" = "Информације";
+"ok" = "OK";
+
