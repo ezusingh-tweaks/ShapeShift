@@ -1,6 +1,6 @@
 //
 //  SettingsView.swift
-//  mondL
+//  ShapeShift
 //
 //  Created by ruter on 18.07.26.
 //
@@ -32,7 +32,7 @@ struct SettingsView: View {
             List {
                 Section {
                     Button {
-                        if let url = URL(string: "https://github.com/rooootdev/mond"),
+                        if let url = URL(string: "https://github.com/ezusingh-tweaks/ShapeShift"),
                            UIApplication.shared.canOpenURL(url) {
                             UIApplication.shared.open(url)
                         }
@@ -161,8 +161,11 @@ struct SettingsView: View {
                     CreditsRow(name: "jailbreak.party", role: NSLocalizedString("credit_partyui_gestaltview", tableName: "SettingsView", comment: ""), profile: URL(string: "https://github.com/jailbreakdotparty")!)
                     CreditsRow(name: "SerStars", role: NSLocalizedString("credit_tendies_repo", tableName: "SettingsView", comment: ""), profile: URL(string: "https://github.com/SerStars")!)
                     CreditsRow(name: "Hikariman", role: NSLocalizedString("credit_localization_project", tableName: "SettingsView", comment: ""), profile: URL(string: "https://github.com/ISvetUNot")!)
+                    CreditsRow(name: "leminlimez", role: "Nugget — verified MobileGestalt keys", profile: URL(string: "https://github.com/leminlimez")!)
                 } header: {
                     Label(NSLocalizedString("credits", tableName: "SettingsView", comment: ""), systemImage: "person.3.fill")
+                } footer: {
+                    Text(try! AttributedString(markdown: "Made with [Mond](https://github.com/rooootdev/mond) 💜 — ShapeShift is an open-source fork. All credit for the underlying research belongs to the developers above."))
                 }
                 Section {
                     Button {

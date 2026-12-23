@@ -1,6 +1,6 @@
 //
 //  TendiesView.swift
-//  mondL
+//  ShapeShift
 //
 //  Created by ruter on 15.08.26.
 //

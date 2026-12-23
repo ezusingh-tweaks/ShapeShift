@@ -1,6 +1,6 @@
 //
 //  LogView.swift
-//  mondL
+//  ShapeShift
 //
 //  Created by ruter on 28.07.26.
 //

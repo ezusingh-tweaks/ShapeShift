@@ -13,8 +13,9 @@ This project is licensed under **GPL-3.0** (see `LICENSE`). As a derivative work
 ## What ShapeShift adds over mond/mondL
 
 - **Expanded device spoofing** — the eligibility spoof list now covers the full iPhone 12, 13, 14, 15, 16 (incl. 16e), 17 and 18 families, so you can target any model your iOS version allows, not just the newest few.
-- **Known Keys library** — the Custom Key (CacheExtra) editor gains a "Known Keys" catalog (the books button in its toolbar). It lists community-verified MobileGestalt keys with readable names, grouped by category and searchable, so you can one-tap a feature instead of pasting obfuscated hashes. Every key in it is one already used as a standalone `CacheExtra` write in this app or in Nugget — no guessed keys.
-- **Rebranded** app name, bundle identifier and build output.
+- **Known Keys library** — the Custom Key (CacheExtra) editor gains a "Known Keys" catalog (the books button in its toolbar). It lists community-verified MobileGestalt keys with readable names, grouped by category and searchable, so you can one-tap a feature instead of pasting obfuscated hashes. Every key in it is one already used as a standalone `CacheExtra` write in this app or in Nugget — no guessed keys. Includes a **Disable / Revert** section that sets the same verified keys back to `0` (e.g. turn AOD off for battery, silence the boot chime).
+- **Its own look** — custom ShapeShift app icon (translucent square/circle/triangle on a violet→pink gradient), a violet accent color, and ShapeShift branding throughout the UI.
+- **Rebranded** app name, bundle identifier, icon and build output.
 
 Everything else (Dynamic Island, Always-On Display, boot chime, charge limit, Action Button, Stage Manager, Apple Intelligence, internal features, the Custom Key editor, Pocket Poster, file browser, localization) is inherited from mondL unchanged.
 

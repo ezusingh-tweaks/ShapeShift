@@ -1,6 +1,6 @@
 //
 //  CEView.swift
-//  mondL
+//  ShapeShift
 //
 //  Created by ruter on 17.08.26.
 //
@@ -434,6 +434,39 @@ let gestalt_library: [GestaltLibraryItem] = [
     .init(category: "Internal", label: "Internal Storage View",
           note: "Enables the internal storage debugging view.",
           pairs: [("LBJfwOEzExRxzlAnSuI7eg", 1)]),
+
+    // Disable / Revert — same verified keys, set to 0. Useful for turning a
+    // capability back off (e.g. AOD for battery) without a full revert.
+    .init(category: "Disable / Revert", label: "Disable Dynamic Island",
+          note: "Turns the Dynamic Island capability back off.",
+          pairs: [("YlEtTtHlNesRBMal1CqRaA", 0)]),
+    .init(category: "Disable / Revert", label: "Disable Always-On Display",
+          note: "Turns AOD off — useful to reclaim battery.",
+          pairs: [("2OOJf1VhaM7NxfRok3HbWQ", 0), ("j8/Omm6s1lsmTDFsXjsBfA", 0)]),
+    .init(category: "Disable / Revert", label: "Disable Boot & Shutdown Chime",
+          note: "Silences the power on / shut down chime.",
+          pairs: [("QHxt+hGLaBPbQJbXiUJX3w", 0)]),
+    .init(category: "Disable / Revert", label: "Disable Charge Limit Menu",
+          note: "Hides the charge-limit setting again.",
+          pairs: [("37NVydb//GP/GrhuTN+exg", 0)]),
+    .init(category: "Disable / Revert", label: "Disable Action Button",
+          note: "Hides the Action Button settings page.",
+          pairs: [("cT44WE1EohiwRzhsZ8xEsw", 0)]),
+    .init(category: "Disable / Revert", label: "Disable Collision SOS",
+          note: "Hides the collision-detection SOS options.",
+          pairs: [("HCzWusHQwZDea6nNhaKndw", 0)]),
+    .init(category: "Disable / Revert", label: "Disable Tap to Wake",
+          note: "Turns the tap-to-wake capability back off.",
+          pairs: [("yZf3GTRMGTuwSV/lD7Cagw", 0)]),
+    .init(category: "Disable / Revert", label: "Disable Camera Control",
+          note: "Hides the Camera Control settings and capability.",
+          pairs: [("CwvKxM2cEogD3p+HYgaW0Q", 0), ("oOV1jhJbdV3AddkcCg0AEA", 0)]),
+    .init(category: "Disable / Revert", label: "Disable Stage Manager",
+          note: "Removes the Stage Manager capability flag.",
+          pairs: [("qeaj75wk3HF4DwQ8qbIi7g", 0)]),
+    .init(category: "Disable / Revert", label: "Re-enable Wallpaper Parallax",
+          note: "Restores wallpaper parallax (undo of the Disable Parallax tweak).",
+          pairs: [("UIParallaxCapability", 1)]),
 ]
 
 struct CELibrarySheet: View {
